@@ -109,6 +109,17 @@ Instead of using heavy third-party SDKs, the backend uses Spring's native `RestT
 
 ---
 
+## 📡 Key API Endpoints
+
+| Method | Endpoint | Description |
+|----------|----------|-------------|
+| POST | /api/analyze | Upload image and get coaching analysis |
+| GET | /api/sessions | Retrieve user session history |
+| POST | /api/chat | Ask follow-up coaching questions |
+| GET | /api/compare | Compare previous sessions |
+
+---
+
 ## 🧠 AI Prompt Engineering & Design
 
 The core value of Ghost Coach relies on highly engineered prompts to guarantee reliable, actionable data from the LLM.
@@ -190,3 +201,9 @@ A secondary role-based view where human coaches can:
 - Log in securely
 - View AI reports for all students
 - Track aggregate academy progress over time
+
+---
+
+## 📄 License
+
+This project Ghost Coach was created as a technical assessment project focused on AI-powered sports coaching and full-stack application development.
