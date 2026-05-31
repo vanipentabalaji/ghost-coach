@@ -10,7 +10,7 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:5173") // Allows your React app to connect
+@CrossOrigin(origins = "http://localhost:5173") // Allows React app to connect
 public class AuthController {
 
     @Autowired
